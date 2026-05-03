@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /php/
+Disallow: /include/
+
+Sitemap: https://www.jenckfraner.com/sitemap.xml

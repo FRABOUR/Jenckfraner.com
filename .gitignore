@@ -1,0 +1,20 @@
+.DS_Store
+*/.DS_Store
+
+.claude/
+
+.env
+.env.*
+*.local
+
+*.sql
+*.sqlite
+*.db
+*.zip
+*.tar
+*.gz
+*backup*
+*sauvegarde*
+
+# Contains live SMTP credentials; keep this file local/server-only.
+php/sendemail.php

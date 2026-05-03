@@ -2316,9 +2316,6 @@ a,
 	.main-menu .navigation > li{
 		margin-right:20px;	
 	}
-	.sticky-header{
-		display:none;	
-	}
 	.fun-facts-section.style-three .row {
 		display: block;
 	}
@@ -2335,6 +2332,9 @@ a,
 	}
 }
 @media only screen and (max-width: 767px){
+	.sticky-header{
+		display:none;
+	}
 	.section {
 		padding: 35px 0;
 	}
